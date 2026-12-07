@@ -3,9 +3,10 @@ using Alpha.Enemies;
 using System.Collections;
 using UnityEngine;
 
-[RequireComponent(typeof(EnemyCombatState))]
 [RequireComponent(typeof(EnemyAI))]
 [RequireComponent(typeof(Animator))]
+[RequireComponent(typeof(Rigidbody))]
+
 public abstract class EnemyController : MonoBehaviour
 {
     protected Animator animator;
@@ -37,19 +38,25 @@ public abstract class EnemyController : MonoBehaviour
         aiController.onTargetInLateralAttack-= HandleTargetInLateralAttack;
         aiController.onCutDistanceToPlayer -= HandleCutDistanceToPlayer;
     }
+
+   
     private void LateUpdate() => rig.localPosition = rigRestPosition;
 
     private void OnAnimatorMove()
     {
         EnemyActions action = enemyCombatState.currentAction;
         if (action == EnemyActions.None || !enemyCombatState.combatDef[action].hasItsOwnMovement) return;
-        Vector3 local = rigRestRotation * (Quaternion.Inverse(transform.rotation) * animator.deltaPosition);
-        aiController.agent.Move(transform.rotation * local);
+        Vector3 delta;
+        if (animator.isHuman)
+            delta = animator.deltaPosition;
+        else
+            delta = transform.rotation * (rigRestRotation * (Quaternion.Inverse(transform.rotation) * animator.deltaPosition));
+
+        aiController.agent.Move(delta * enemyCombatState.combatDef[action].movementMultiplierOnOwnMovement);
     }
 
     //Actiunile apelate din ENEMY AI -> actiuni still combat;
-    private void HandleTargetInAttackRange()
-    {enemyCombatState.TryStart(EnemyActions.Attack);}
+    private void HandleTargetInAttackRange() {enemyCombatState.TryStart(EnemyActions.Attack);}
     public abstract void HandleCutDistanceToPlayer();
     public virtual void HandleTargetInLateralAttack()
     {

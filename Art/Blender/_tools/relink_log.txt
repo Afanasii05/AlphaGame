@@ -1,0 +1,71 @@
+00:06.875  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Player\Lich_PlayerRefined.blend"
+00:07.078  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Player\Lich_PlayerV2.blend"
+00:07.125  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\OathboundKnight.blend"
+00:07.203  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Rootbound.blend"
+00:07.328  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\StoneGolem.blend"
+00:07.390  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\StoneSentinel.blend"
+00:07.437  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith.blend"
+00:07.718  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith_bakesource.blend"
+00:07.765  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith_parts.blend"
+00:07.796  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_CastleKit.blend"
+00:07.843  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_FieldKit.blend"
+00:07.906  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_SwampKit.blend"
+00:07.968  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\CinderCourtyard_Kit.blend"
+00:08.109  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\RiddleBanners.blend"
+00:08.140  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\Bushes.blend"
+00:08.156  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\Catedrala\Statue.blend"
+00:08.218  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Weapons\Sword_Source.blend"
+00:08.250  reports          | ERROR Unable to pack file, source path 'C:\Users\Fanel\AppData\Local\Temp\T_RuneGlow.png' not found
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+00:08.265  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Weapons\HammerStages.blend"
+00:08.328  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Lich_LowerBodyRework.blend"
+00:08.406  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Lich_Character_fixed.blend"
+00:08.468  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Sword_thin_grip.blend"
+00:08.500  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Catedrala_inainte_de_texturare.blend"
+Info: Saved "Lich_PlayerRefined.blend"
+RELINK 18 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Player\Lich_PlayerRefined.blend
+Info: Saved "Lich_PlayerV2.blend"
+RELINK 14 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Player\Lich_PlayerV2.blend
+Info: Saved "OathboundKnight.blend"
+RELINK 24 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\OathboundKnight.blend
+Info: Saved "Rootbound.blend"
+RELINK 24 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Rootbound.blend
+Info: Saved "StoneGolem.blend"
+RELINK 2 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\StoneGolem.blend
+Info: Saved "StoneSentinel.blend"
+RELINK 2 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\StoneSentinel.blend
+Info: Saved "Shacklewraith.blend"
+RELINK 18 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith.blend
+Info: Saved "Shacklewraith_bakesource.blend"
+RELINK 19 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith_bakesource.blend
+Info: Saved "Shacklewraith_parts.blend"
+RELINK 18 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith_parts.blend
+Info: Saved "BrokenOath_CastleKit.blend"
+RELINK 0 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_CastleKit.blend
+Info: Saved "BrokenOath_FieldKit.blend"
+RELINK 1 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_FieldKit.blend
+Info: Saved "BrokenOath_SwampKit.blend"
+RELINK 25 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_SwampKit.blend
+Info: Saved "CinderCourtyard_Kit.blend"
+RELINK 19 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\CinderCourtyard_Kit.blend
+Info: Saved "RiddleBanners.blend"
+RELINK 15 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\RiddleBanners.blend
+Info: Saved "Bushes.blend"
+RELINK 0 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\Bushes.blend
+Info: Saved "Statue.blend"
+RELINK 1 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\Catedrala\Statue.blend
+Info: Saved "Sword_Source.blend"
+RELINK 12 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Weapons\Sword_Source.blend
+Info: Saved "HammerStages.blend"
+RELINK 35 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Weapons\HammerStages.blend
+Info: Saved "Lich_LowerBodyRework.blend"
+RELINK 12 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Lich_LowerBodyRework.blend
+Info: Saved "Lich_Character_fixed.blend"
+RELINK 0 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Lich_Character_fixed.blend
+Info: Saved "Sword_thin_grip.blend"
+RELINK 12 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Sword_thin_grip.blend
+Info: Saved "Catedrala_inainte_de_texturare.blend"
+RELINK 3 C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Catedrala_inainte_de_texturare.blend
+ERROR: Image "C:\Users\Fanel\AppData\Local\Temp\T_RuneGlow.png" not available. Keeping packed image
+
+Blender quit

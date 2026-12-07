@@ -53,6 +53,7 @@ namespace Alpha.Combat
     [Serializable]
     public class EnemyActionDefinition : ActionDefinition<EnemyActions>
     {
+        [Min(0f)] public float movementMultiplierOnOwnMovement = 1f;
         public List<Collider> hitboxes = new();
     }
 }

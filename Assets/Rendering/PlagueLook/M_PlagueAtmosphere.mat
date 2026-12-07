@@ -28,17 +28,20 @@ Material:
     - _BaseHeight: -3
     - _Debug: 0
     - _Density: 0.05
+    - _HazeDensity: 0.008
+    - _HazeStart: 15
     - _HeightFalloff: 0.045
-    - _HorizonHaze: 0.14
+    - _HorizonHaze: 0.1
     - _HorizonWidth: 3.5
-    - _Lift: 0.045
+    - _Lift: 0.03
     - _MaxOpacity: 0.78
+    - _NearGlow: 0.15
     - _SkyAmount: 0.6
     - _StartDistance: 12
     - _SunCorePower: 90
-    - _SunCoreStrength: 0.45
+    - _SunCoreStrength: 0.35
     - _SunPower: 9
-    - _SunStrength: 0.22
+    - _SunStrength: 0.14
     m_Colors:
     - _FogColor: {r: 0.62, g: 0.56, b: 0.68, a: 1}
     - _HazeColor: {r: 0.7, g: 0.6, b: 0.7, a: 1}

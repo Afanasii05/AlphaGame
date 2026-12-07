@@ -9,7 +9,7 @@ Files (Art/Blender/Export/PlayerV2/)
   T_LichV2_Cloth_AO.png                linear
   T_LichV2_Armour_BaseColor.png / _Normal / _MetallicSmoothness / _AO / _Emission
   T_LichV2_Bone_BaseColor.png   / _Normal / _MetallicSmoothness / _AO / _Emission
-  Source: Art/Blender/Lich_PlayerV2.blend
+  Source: Art/Blender/Player/Lich_PlayerV2.blend
 
 Materials -> textures (URP Lit)
   M_LichV2_Cloth   hood, cloak layers, tunic, bandages     BaseColor, Normal, MetallicSmoothness, AO

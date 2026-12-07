@@ -1,8 +1,8 @@
 BROKEN OATH - SWAMP (Arena 3): THE ROOTBOUND boss, its hazards, and the swamp environment kit
 =========================================================================================
 
-Sources:  Art/Blender/Rootbound.blend           (boss + hazards)
-          Art/Blender/BrokenOath_SwampKit.blend  (environment kit)
+Sources:  Art/Blender/Enemies/Rootbound.blend           (boss + hazards)
+          Art/Blender/Environment/BrokenOath_SwampKit.blend  (environment kit)
 Units: metres. FBX: -Z forward, Y up, FBX units scale, no leaf bones, primary bone axis Y, secondary X.
 Textures: URP Lit sets. MetallicSmoothness = R metal, A smoothness. Normal maps are OpenGL (Unity default).
 Pivots sit on the ground (z = 0) unless a note below says otherwise.

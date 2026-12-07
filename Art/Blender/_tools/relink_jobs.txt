@@ -1,0 +1,22 @@
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Player\Lich_PlayerRefined.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Player\Lich_PlayerV2.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\OathboundKnight.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Rootbound.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\StoneGolem.blend|C:\Users\Fanel\GameUnity\AlphaGame\BlenderSources\StoneGolem
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\StoneSentinel.blend|C:\Users\Fanel\GameUnity\AlphaGame\BlenderSources\StoneSentinel
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith.blend|C:\Users\Fanel\GameUnity\AlphaGame\BlenderSources\Shacklewraith
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith_bakesource.blend|C:\Users\Fanel\GameUnity\AlphaGame\BlenderSources\Shacklewraith
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith_parts.blend|C:\Users\Fanel\GameUnity\AlphaGame\BlenderSources\Shacklewraith
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_CastleKit.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_FieldKit.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_SwampKit.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\CinderCourtyard_Kit.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\RiddleBanners.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\Bushes.blend|C:\Users\Fanel\GameUnity\AlphaGame\BlenderSources
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\Catedrala\Statue.blend|C:\Users\Fanel\GameUnity\AlphaGame\BlenderSources\Statue
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Weapons\Sword_Source.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Assets\Weapons\Sword_Unity
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Weapons\HammerStages.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Lich_LowerBodyRework.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\Backups
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Lich_Character_fixed.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\_Backup
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Sword_thin_grip.blend|C:\Users\Fanel\GameUnity\AlphaGame\My project\_Backup
+C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Catedrala_inainte_de_texturare.blend|C:\Users\Fanel\GameUnity\AlphaGame\BlenderSources\GothicFacade

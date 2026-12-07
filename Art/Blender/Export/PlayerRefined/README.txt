@@ -1,7 +1,7 @@
 Lich Player - Refined
 =====================
 
-Source file: Art/Blender/Lich_PlayerRefined.blend
+Source file: Art/Blender/Player/Lich_PlayerRefined.blend
 Base model:  Assets/Character/MainPlayerModel/Assets/Character/Lich_Character.fbx (unchanged, rig reused as-is)
 
 FILES

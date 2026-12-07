@@ -17,9 +17,11 @@ namespace Alpha.Interfaces
         [SerializeField] float armor = 1.0f;
         [SerializeField] float Max_Health = 100f;
         [SerializeField] float knockBackProtection = 1.0f;
+        
         float currentHealth;
         protected float lastKnockBackTime;
         protected bool isInKnockBack;
+        protected bool hasDied;
         Color fullColor;
         Rigidbody rb;
         //E pt domain  reload oprin sa mi se reseteze astea statice
@@ -58,7 +60,8 @@ namespace Alpha.Interfaces
             UpdateHealthLight();
             if (currentHealth <= 0)
             {
-                HandleDeath();
+                if(!hasDied)
+                    HandleDeath();
                 return;
             }
             StartCoroutine(colorPulse());
@@ -83,6 +86,7 @@ namespace Alpha.Interfaces
 
         protected void HandleDeath()
         {
+            hasDied = true;
             EndCharacter();                   //Functie handled de clasele derivate
             StartCoroutine(spawnDeathSmoke());
         }

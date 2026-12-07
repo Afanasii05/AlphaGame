@@ -1,0 +1,47 @@
+00:01.984  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Player\Lich_PlayerRefined.blend"
+00:02.047  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Player\Lich_PlayerV2.blend"
+00:02.063  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\OathboundKnight.blend"
+00:02.094  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Rootbound.blend"
+00:02.172  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\StoneGolem.blend"
+00:02.203  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\StoneSentinel.blend"
+00:02.234  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith.blend"
+00:02.375  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith_bakesource.blend"
+00:02.406  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Enemies\Shacklewraith\Shacklewraith_parts.blend"
+00:02.422  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_CastleKit.blend"
+00:02.438  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_FieldKit.blend"
+00:02.453  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\BrokenOath_SwampKit.blend"
+00:02.484  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\CinderCourtyard_Kit.blend"
+00:02.563  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\RiddleBanners.blend"
+00:02.578  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\Bushes.blend"
+00:02.578  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Environment\Catedrala\Statue.blend"
+00:02.625  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Weapons\Sword_Source.blend"
+00:02.641  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\Weapons\HammerStages.blend"
+00:02.688  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Lich_LowerBodyRework.blend"
+00:02.734  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Lich_Character_fixed.blend"
+00:02.766  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Sword_thin_grip.blend"
+00:02.781  blend            | Read blend: "C:\Users\Fanel\GameUnity\AlphaGame\My project\Art\Blender\_Backup\Catedrala_inainte_de_texturare.blend"
+CHECK 0 Lich_PlayerRefined.blend []
+CHECK 0 Lich_PlayerV2.blend []
+CHECK 0 OathboundKnight.blend []
+CHECK 0 Rootbound.blend []
+CHECK 0 StoneGolem.blend []
+CHECK 0 StoneSentinel.blend []
+CHECK 18 Shacklewraith.blend ['//..\\..\\..\\..\\..\\..\\..\\OneDrive - unibuc.ro\\Desktop\\Mats\\Clay006_2K-PNG\\Clay006_2K-PNG_Color.png', '//..\\..\\..\\..\\..\\..\\..\\OneDrive - unibuc.ro\\Desktop\\Mats\\Clay006_2K-PNG\\Clay006_2K-PNG_Displacement.png', '//..\\..\\..\\..\\..\\..\\..\\OneDrive - unibuc.ro\\Desktop\\Mats\\Clay006_2K-PNG\\Clay006_2K-PNG_Roughness.png']
+CHECK 19 Shacklewraith_bakesource.blend ['//..\\..\\..\\..\\..\\..\\..\\OneDrive - unibuc.ro\\Desktop\\Mats\\Clay006_2K-PNG\\Clay006_2K-PNG_Color.png', '//..\\..\\..\\..\\..\\..\\..\\OneDrive - unibuc.ro\\Desktop\\Mats\\Clay006_2K-PNG\\Clay006_2K-PNG_Displacement.png', '//..\\..\\..\\..\\..\\..\\..\\OneDrive - unibuc.ro\\Desktop\\Mats\\Clay006_2K-PNG\\Clay006_2K-PNG_Roughness.png']
+CHECK 18 Shacklewraith_parts.blend ['//..\\..\\..\\..\\..\\..\\..\\OneDrive - unibuc.ro\\Desktop\\Mats\\Clay006_2K-PNG\\Clay006_2K-PNG_Color.png', '//..\\..\\..\\..\\..\\..\\..\\OneDrive - unibuc.ro\\Desktop\\Mats\\Clay006_2K-PNG\\Clay006_2K-PNG_Displacement.png', '//..\\..\\..\\..\\..\\..\\..\\OneDrive - unibuc.ro\\Desktop\\Mats\\Clay006_2K-PNG\\Clay006_2K-PNG_Roughness.png']
+CHECK 0 BrokenOath_CastleKit.blend []
+CHECK 0 BrokenOath_FieldKit.blend []
+CHECK 0 BrokenOath_SwampKit.blend []
+CHECK 0 CinderCourtyard_Kit.blend []
+CHECK 0 RiddleBanners.blend []
+CHECK 0 Bushes.blend []
+CHECK 0 Statue.blend []
+CHECK 11 Sword_Source.blend ['//..\\..\\..\\Assets\\Weapons\\Gravel043_2K-PNG\\Gravel043_2K-PNG_Color.png', '//..\\..\\..\\Assets\\Weapons\\Gravel043_2K-PNG\\Gravel043_2K-PNG_NormalGL.png', '//..\\..\\..\\Assets\\Weapons\\Gravel043_2K-PNG\\Gravel043_2K-PNG_Roughness.png']
+CHECK 5 HammerStages.blend ['//..\\..\\..\\Assets\\Weapons\\Sword_Unity\\Assets\\Sword\\Textures\\T_Gravel043_Color.png', '//..\\..\\..\\Assets\\Weapons\\Sword_Unity\\Assets\\Sword\\Textures\\T_Gravel043_Normal.png', '//..\\..\\..\\Assets\\Weapons\\Sword_Unity\\Assets\\Sword\\Textures\\T_Metal046B_Color.png']
+CHECK 11 Lich_LowerBodyRework.blend ['//..\\..\\..\\Assets\\Weapons\\Sword_Unity\\Assets\\Sword\\Gravel043_2K-PNG_Color.png', '//..\\..\\..\\Assets\\Weapons\\Sword_Unity\\Assets\\Sword\\Gravel043_2K-PNG_NormalGL.png', '//..\\..\\..\\Assets\\Weapons\\Sword_Unity\\Assets\\Sword\\Gravel043_2K-PNG_Roughness.png']
+CHECK 0 Lich_Character_fixed.blend []
+CHECK 11 Sword_thin_grip.blend ['//..\\..\\..\\Assets\\Weapons\\Sword_Unity\\Assets\\Sword\\Gravel043_2K-PNG_Color.png', '//..\\..\\..\\Assets\\Weapons\\Sword_Unity\\Assets\\Sword\\Gravel043_2K-PNG_NormalGL.png', '//..\\..\\..\\Assets\\Weapons\\Sword_Unity\\Assets\\Sword\\Gravel043_2K-PNG_Roughness.png']
+CHECK 0 Catedrala_inainte_de_texturare.blend []
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
