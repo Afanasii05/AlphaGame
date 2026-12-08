@@ -795,7 +795,7 @@ MonoBehaviour:
     trigger: Hit
     layer: 0
     mode: 2
-    coolDownTime: 0
+    coolDownTime: 1
     knockBackPower: 0
     hitboxScaleofWeapon: {x: 1, y: 1, z: 1}
     comboWindow: 0

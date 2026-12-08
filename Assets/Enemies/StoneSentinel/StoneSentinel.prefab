@@ -10385,13 +10385,14 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 1
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes:
     - {fileID: 8531215713373330779}
   - name: GetHit
     trigger: Hit
     layer: 0
     mode: 2
-    coolDownTime: 0
+    coolDownTime: 0.6
     knockBackPower: 0
     hitboxScaleofWeapon: {x: 0, y: 0, z: 0}
     comboWindow: 0
@@ -10403,6 +10404,7 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 2
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes: []
   - name: Stomp
     trigger: Stomp
@@ -10420,6 +10422,7 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 3
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes:
     - {fileID: 5889606063185516047}
     - {fileID: 968795302266243732}
@@ -10440,6 +10443,7 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 5
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes: []
   - name: Special
     trigger: Special
@@ -10457,6 +10461,7 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 6
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes: []
   animator: {fileID: 900254249417427866}
 --- !u!114 &2946276028494369186

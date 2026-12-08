@@ -1,5 +1,6 @@
 using Alpha.Combat;
 using Alpha.Enemies;
+using Alpha.Interfaces;
 using System.Collections;
 using UnityEngine;
 
@@ -15,14 +16,19 @@ public abstract class EnemyController : MonoBehaviour
     [SerializeField] Transform rig;
     [SerializeField] ParticleSystem stompVFX;
     [SerializeField] Transform stompPoint;
+    [SerializeField] NpcAttributes npcAttributes;
     Vector3 rigRestPosition;
     Quaternion rigRestRotation;
+    protected bool canActivateSpecialAttack;
+    protected bool consumedSpecialAttack;
+
 
     private void Awake()
     {
         animator = GetComponent<Animator>();
         enemyCombatState = GetComponent<EnemyCombatState>();
         aiController = GetComponent<EnemyAI>();
+        npcAttributes = GetComponent<NpcAttributes>();
         rigRestPosition = rig.localPosition;
         rigRestRotation = rig.localRotation;
     }
@@ -31,15 +37,17 @@ public abstract class EnemyController : MonoBehaviour
         aiController.onTargetInAttackRange += HandleTargetInAttackRange;
         aiController.onTargetInLateralAttack += HandleTargetInLateralAttack;
         aiController.onCutDistanceToPlayer += HandleCutDistanceToPlayer;
+        npcAttributes.onLowHealth += HandleLowHealth;
     }
     private void OnDisable() 
     {
         aiController.onTargetInAttackRange -= HandleTargetInAttackRange;
         aiController.onTargetInLateralAttack-= HandleTargetInLateralAttack;
         aiController.onCutDistanceToPlayer -= HandleCutDistanceToPlayer;
+        npcAttributes.onLowHealth -= HandleLowHealth;
     }
+    private void HandleLowHealth() => canActivateSpecialAttack = true;
 
-   
     private void LateUpdate() => rig.localPosition = rigRestPosition;
 
     private void OnAnimatorMove()

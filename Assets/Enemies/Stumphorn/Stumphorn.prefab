@@ -755,7 +755,7 @@ MonoBehaviour:
     trigger: Hit
     layer: 0
     mode: 2
-    coolDownTime: 0
+    coolDownTime: 0.4
     knockBackPower: 0
     hitboxScaleofWeapon: {x: 0, y: 0, z: 0}
     comboWindow: 0
@@ -767,6 +767,7 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 2
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes: []
   - name: Attack
     trigger: Attack
@@ -784,6 +785,7 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 1
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes:
     - {fileID: 1699906590553034944}
   - name: Stomp
@@ -802,6 +804,7 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 3
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes:
     - {fileID: 1608221875797266269}
     - {fileID: 2341178700488371150}
@@ -821,6 +824,7 @@ MonoBehaviour:
     hasItsOwnMovement: 1
     action: 4
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes:
     - {fileID: 1608221875797266269}
     - {fileID: 2341178700488371150}
@@ -842,6 +846,7 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 0
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes: []
   - name: Death
     trigger: Death
@@ -859,6 +864,7 @@ MonoBehaviour:
     hasItsOwnMovement: 0
     action: 5
     nextAction: 0
+    movementMultiplierOnOwnMovement: 1
     hitboxes: []
   animator: {fileID: 739989206327198778}
 --- !u!114 &473480006145341409

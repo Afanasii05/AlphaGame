@@ -5,6 +5,7 @@
   {"name":"BrickReclaimed","category":"masonry","maps":["Color","Normal","Roughness"],"res":2048,"avgColor":"#77655A","lum":0.41,"usedBy":["M_Brick"]},
   {"name":"Bricks112A","category":"masonry","maps":["AO","Color","Normal","Roughness"],"res":2048,"avgColor":"#847C71","lum":0.49,"usedBy":["M_FloorFlag"],"extUsers":1},
   {"name":"Clay006","category":"ground","maps":["Color","Normal","Roughness"],"res":2048,"avgColor":"#9E785C","lum":0.49,"sameMapsAs":["Normal=Limestone","Roughness=Limestone"]},
+  {"name":"Coffin","category":"misc","maps":["Color","MS"],"res":2048,"avgColor":"#352E24","lum":0.18,"usedBy":["M_CoffinBronze"]},
   {"name":"CornerScene","category":"misc","maps":["Decals_Grime","cornerScene_Paint"],"res":2048,"avgColor":"","lum":0.0,"usedBy":["M_Decals_Grime"]},
   {"name":"DecalsAtlas","category":"misc","maps":["Color","Normal"],"res":2048,"avgColor":"#252621","lum":0.15,"usedBy":["M_DecalsAtlas"]},
   {"name":"FloorDecals","category":"misc","maps":["Color"],"res":2048,"avgColor":"#7E5941","lum":0.37,"usedBy":["M_FloorDecals"]},
@@ -37,6 +38,7 @@
   {"name":"M_Bronze","category":"metal","shader":"Universal Render Pipeline/Lit","sets":["Metal062C"],"tiling":2.0,"tilesPerMeter":0.929,"tint":"#EDE1C4","models":11},
   {"name":"M_CathedralFloor","category":"stone","shader":"Universal Render Pipeline/Lit","parent":"M_RuinStone","sets":["Moss002","Rock060","ThroneStone"],"tiling":1.0,"tilesPerMeter":0.5,"tint":"#DBD1C4","models":1},
   {"name":"M_CliffRock","category":"stone","shader":"Universal Render Pipeline/Lit","sets":["Moss002","Rock031","Rock058","Rock063","Rock064"],"tiling":0.25,"tilesPerMeter":0.058,"tint":"#FFFFFF","models":5},
+  {"name":"M_CoffinBronze","category":"metal","shader":"Universal Render Pipeline/Lit","sets":["Coffin"],"tiling":1.0,"tilesPerMeter":0.08,"tint":"#FFFFFF","models":1},
   {"name":"M_DecalsAtlas","category":"misc","shader":"Universal Render Pipeline/Lit","sets":["DecalsAtlas"],"tiling":1.0,"tilesPerMeter":0.339,"tint":"#FFFFFF","models":3},
   {"name":"M_Decals_Grime","category":"misc","shader":"Universal Render Pipeline/Lit","sets":["CornerScene"],"tiling":1.0,"tint":"#D9D9D1"},
   {"name":"M_Earth","category":"ground","shader":"Universal Render Pipeline/Lit","sets":["Ground105","Moss002"],"tiling":0.8,"tilesPerMeter":0.396,"tint":"#CEC5C5","models":6},
@@ -86,6 +88,6 @@
   "Assets/World/Arena1/Art/Atmos (8)",
   "Assets/Environment/Podium_Unity (6)",
   "Assets/Weapons/Sword_Unity/Assets/Sword/Textures (6)",
-  "... +31 foldere mici"
+  "... +32 foldere mici"
 ]
 }

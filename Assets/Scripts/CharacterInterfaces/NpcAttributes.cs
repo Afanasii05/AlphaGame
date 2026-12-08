@@ -1,4 +1,5 @@
 using Alpha.Combat;
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -11,6 +12,7 @@ namespace Alpha.Interfaces
         [SerializeField] float delayForRecover=0.4f;
         public bool isRecovering;
         Coroutine recover;
+        public event Action onLowHealth;
 
         protected override void Awake()
         {
@@ -21,7 +23,10 @@ namespace Alpha.Interfaces
 
         protected override void StartHitState()
         {
-            npcState.StartAction(EnemyActions.GetHit);
+            if(currentHealth <= Max_Health * 0.5f)
+                onLowHealth?.Invoke();
+            
+            npcState.TryStart(EnemyActions.GetHit);
             npcController.aiController.Aggro(); // daca il lovesc, ma vede indiferent de unghi/distanta
             
         }

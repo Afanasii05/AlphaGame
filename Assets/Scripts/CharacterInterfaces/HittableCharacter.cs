@@ -15,10 +15,10 @@ namespace Alpha.Interfaces
         [SerializeField] protected float knockBackDuration = 0.5f;
         [SerializeField] float knockBackCooldown = 1f;
         [SerializeField] float armor = 1.0f;
-        [SerializeField] float Max_Health = 100f;
+        [SerializeField] protected float Max_Health = 100f;
         [SerializeField] float knockBackProtection = 1.0f;
         
-        float currentHealth;
+        protected float currentHealth;
         protected float lastKnockBackTime;
         protected bool isInKnockBack;
         protected bool hasDied;
